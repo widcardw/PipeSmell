@@ -7,3 +7,7 @@ data/raw/repos/
 experiments/figures/
 .DS_Store
 *.egg-info/
+.env
+data/ground_truth/annotations/
+data/ground_truth/annotation.log
+data/ground_truth/candidates_screened.csv
