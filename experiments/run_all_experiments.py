@@ -718,11 +718,11 @@ def main():
     # ── 3. 运行所有方法 ──
     print("\n  Running all methods...")
     methods = {
-        "PipeSmell": run_pipesmell,
+        # "PipeSmell": run_pipesmell,
         "Keyword": run_baseline_keyword,
-        "Heuristic": run_baseline_heuristic,
-        "SonarQube-style": run_baseline_sonarqube,
-        "PMD-style": run_baseline_pmd,
+        # "Heuristic": run_baseline_heuristic,
+        # "SonarQube-style": run_baseline_sonarqube,
+        # "PMD-style": run_baseline_pmd,
     }
 
     all_predictions: Dict[str, List[Dict]] = {}

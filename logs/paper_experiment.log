@@ -1,0 +1,41 @@
+2026-03-24 20:14:57 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 20:14:57 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 20:14:57 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 20:14:57 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 20:14:58 - PaperExperiment - INFO - [PipeSmell] 检测完成: 256 smells, 1013.3ms
+2026-03-24 20:18:27 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 20:18:27 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 20:18:27 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 20:18:27 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 20:18:29 - PaperExperiment - INFO - [PipeSmell] 检测完成: 348 smells, 1336.8ms
+2026-03-24 20:19:46 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 20:19:46 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 20:19:46 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 20:19:46 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 20:19:48 - PaperExperiment - INFO - [PipeSmell] 检测完成: 353 smells, 1346.3ms
+2026-03-24 20:23:42 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 20:23:42 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 20:23:42 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 20:23:42 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 20:23:44 - PaperExperiment - INFO - [PipeSmell] 检测完成: 354 smells, 1599.9ms
+2026-03-24 20:42:50 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 20:42:50 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 20:42:50 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 20:42:50 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 20:42:52 - PaperExperiment - INFO - [PipeSmell] 检测完成: 354 smells, 1525.7ms
+2026-03-24 20:43:57 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 20:43:57 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 20:43:57 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 20:43:57 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 20:43:58 - PaperExperiment - INFO - [PipeSmell] 检测完成: 354 smells, 1448.6ms
+2026-03-24 21:50:43 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 21:50:43 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 21:50:43 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 21:50:43 - PaperExperiment - INFO - [PipeSmell] 开始检测...
+2026-03-24 21:50:44 - PaperExperiment - INFO - [PipeSmell] 检测完成: 354 smells, 1522.1ms
+2026-03-24 22:05:38 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 22:05:38 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 22:05:38 - PaperExperiment - INFO -   待检测文件: 300
+2026-03-24 22:26:49 - PaperExperiment - INFO - 加载 Ground Truth: /home/cj/projects/pipesmell/PipeSmell/data/ground_truth/ground_truth_final.json
+2026-03-24 22:26:49 - PaperExperiment - INFO -   Ground Truth 条目: 3097
+2026-03-24 22:26:49 - PaperExperiment - INFO -   待检测文件: 300
